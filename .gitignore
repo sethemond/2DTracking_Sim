@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Generated outputs — ignore timestamped runs, keep README reference images
+outputs/*.gif
+outputs/*_v1.0_2*.png
+# Un-ignore the two stable reference images used in README
+!outputs/sim2d_preview.png
+!outputs/sim2d_animation.gif
+!outputs/signal_chain_detail.png
+
+# OS
+.DS_Store
+Thumbs.db
